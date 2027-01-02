@@ -35,15 +35,6 @@ A creative web development project combining frontend technologies with interact
 - Narrative-driven website design
 - The theme: "The Developer Who Never Existed"
 
-### 03. Upcoming React Project
-
-Currently strengthening my React fundamentals and preparing to build a practical, portfolio-worthy React application.
-
-- Component-based architecture
-- Props and state management
-- Conditional rendering
-- Interactive user interface
-
 ## Current Focus
 
 - Strengthening software development fundamentals
